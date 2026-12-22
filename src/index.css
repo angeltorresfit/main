@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+
+html,
+body {
+  background: #0a0a0a;
+}
